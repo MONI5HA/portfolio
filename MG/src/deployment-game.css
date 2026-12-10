@@ -1,0 +1,24 @@
+.reality { display: grid; grid-template-columns: minmax(0, 1fr) minmax(290px, 480px); align-items: start; gap: clamp(24px, 6vw, 90px); padding-block: clamp(32px, 6vw, 70px); border-top: 1px solid var(--border); scroll-margin-top: 16px; }
+.reality h2 { max-width: 9ch; font-size: clamp(2.6rem, 6vw, 5.3rem); line-height: .95; letter-spacing: -.055em; margin: 12px 0; }
+.reality h2 span { color: var(--purple); }
+.reality-intro { max-width: 43ch; color: var(--muted); line-height: 1.65; }
+.reality-modules { list-style: none; padding: 0; display: flex; flex-wrap: wrap; gap: 8px; }
+.reality-modules li { color: var(--muted); padding: 6px 9px; border: 1px solid var(--border); border-radius: 6px; font-size: .8rem; }
+.reality-modules [data-collected='true'] { border-color: #76c6ad; color: #b5f5db; }
+.reality-panel { border: 1px solid #4e4668; border-radius: 20px; padding: clamp(12px, 3vw, 20px); background: #211e32; box-shadow: 0 16px 46px #0d0c1c80; }
+.reality-toolbar { display: flex; align-items: center; justify-content: space-between; margin-bottom: 12px; }
+.reality-board { display: grid; grid-template-columns: repeat(5, minmax(0, 1fr)); gap: 4px; padding: 6px; border: 1px solid #4e4668; border-radius: 10px; background: #171525; touch-action: manipulation; }
+.reality-tile { aspect-ratio: 1; position: relative; display: grid; place-items: center; min-width: 0; padding: 0; border: 1px solid #514b69; border-radius: 5px; background: #35304b; }
+.reality-tile--floor:hover { background: #51496d; }
+.reality-tile--wall { background: repeating-linear-gradient(135deg,#211e33 0 7px,#29253c 7px 14px); border-color: #342e47; cursor: default; }
+.reality-tile--exit { color: #a0f3d3; border-color: #609e8e; font-size: 1.3rem; }
+.reality-token { color: #ffe29d; font-size: 1.3rem; text-shadow: 0 0 12px #ffba58; }
+.reality-tile .avatar { left: 50%; bottom: 50%; transform: translate(-50%, 50%); }
+.reality-status { min-height: 3em; padding: 10px 0; color: var(--muted); font-size: .86rem; line-height: 1.5; }
+.reality-directions { display: flex; flex-wrap: wrap; justify-content: center; gap: 7px; }
+.reality-directions .button { min-width: 44px; }
+.controls a { color: var(--purple); margin-inline-start: 8px; display: inline-block; }
+.controls a:hover { text-decoration: underline; }
+@media (max-width: 720px) { .reality { grid-template-columns: minmax(0, 1fr); }.reality-board { max-width: 390px; margin-inline: auto; } }
+
+.coming-soon { min-height: 100svh; display: grid; place-items: center; }.coming-soon h1 { font-size: clamp(2.4rem, 6vw, 4rem); letter-spacing: -.045em; outline: none; }

@@ -82,7 +82,7 @@ export const experience = [
 
 export const education = [
   {
-    year: "2024 - Present",
+    year: "2024 - 2025",
     role: "Masters in Applied Computing",
     company: "The University of Windsor, Canada",
     description:

@@ -1,0 +1,50 @@
+[
+  {
+    "title": "PodcastHM",
+    "summary": "An Android app that uses a listener’s interests and location to create personalized audio podcasts.",
+    "description": "I developed an innovative mobile app that transforms user preferences such as location, topics, and interests into personalized, dynamic audio podcasts, delivering a uniquely tailored storytelling experience. The app analyzes the user's selected interests and preferences, curating real-time, customized podcast content such as news, entertainment, and niche topics. By leveraging advanced algorithms, the app ensures that users receive relevant and engaging content that updates based on their behavior and preferences. The intuitive user interface makes it easy for users to input their preferences and enjoy a seamless, personalized listening experience, making every podcast session feel unique and engaging.",
+    "url": "https://devpost.com/software/podcasthm"
+  },
+  {
+    "title": "FamClan - Family Social Media Platform",
+    "summary": "A family social app with messaging, shared tasks, reminders, video calling, and LLM-powered activity suggestions.",
+    "description": "FamClan is a family-oriented app designed to bring families closer through features like post sharing, reminders, to-do lists, video calling, chat messaging, and AI-powered family activity suggestions using LLM (Large Language Model) technology. The app is powered by a DevOps-first approach, utilizing Azure DevOps, Azure Logic Apps, and GitHub Actions for seamless automation and deployment. The CI/CD pipeline is managed with GitHub Actions, automating build, test, and deployment processes. Azure DevOps is used for end-to-end project management, code repository, and CI/CD integration with Azure services. Azure Logic Apps handle workflow automation, including notification triggers, scheduled reminders, and event-driven messaging. The application is deployed on Azure App Services for the backend, while the frontend is hosted on Azure Static Web Apps. Azure SQL Database and Cosmos DB are used for structured and NoSQL data storage, respectively. Application monitoring and logging are implemented using Azure Monitor and Application Insights for real-time performance tracking and debugging. Security best practices include Azure AD authentication, automated security scans in the CI/CD pipeline, and RBAC for resource access control. This project highlights modern DevOps practices using Azure, ensuring a scalable, secure, and efficient family connectivity platform, with future improvements focused on enhancing AI-driven personalization and optimizing cloud resource utilization.",
+    "url": "https://github.com/MONI5HA/familyclan"
+  },
+  {
+    "title": "My-Tracker",
+    "summary": "A React and Firebase app for saving and finding questions and answers by topic.",
+    "description": "My-Tracker is a dynamic and interactive web application built with React.js and Firebase that allows users to store and retrieve questions and answers categorized under different topics. Users can:  📌 Add questions & answers under specific categories.  🔍 Fetch and display them in a clean, responsive UI.  🎨 Select different categories dynamically.  📊 Store data in Firebase in an organized way.",
+    "url": "https://github.com/MONI5HA/my-tracker/tree/master"
+  },
+  {
+    "title": "CI/CD Pipeline for a Web App (React or Node.js)",
+    "summary": "A paving e-commerce app that demonstrates automated builds, containerized deployments, and AWS infrastructure.",
+    "description": "This project is an e-commerce website focused on selling paving materials, with a strong emphasis on DevOps integration for automation, deployment, and scalability. The tech stack includes React.js for the frontend, Node.js with Express.js for the backend, and MongoDB (or PostgreSQL) for the database. The DevOps implementation involves a CI/CD pipeline using GitHub Actions, automating code testing, linting, and deployment. The application is containerized with Docker, with a Docker Compose setup for local development and future scalability with Kubernetes. Infrastructure is provisioned using Terraform, deploying the app on AWS (EC2, S3, RDS) with an NGINX load balancer. The frontend is hosted on AWS S3 + CloudFront, ensuring performance optimization. Monitoring and logging are handled using Prometheus, Grafana dashboards, and AWS CloudWatch logs for real-time tracking and debugging. This project showcases expertise in CI/CD automation, cloud deployment, infrastructure as code, and monitoring, making it a robust demonstration of modern DevOps best practices. Future enhancements include Kubernetes migration, Terraform module improvements, and automated security scans to further optimize scalability and security.",
+    "url": "https://paving-c001d.firebaseapp.com/home"
+  },
+  {
+    "title": "Global Health Risk Prediction Through Dietary Patterns",
+    "summary": "A data science project exploring how dietary patterns correlate with chronic disease risk.",
+    "description": "The rising prevalence of lifestyle diseases such as diabetes and heart disease is a growing public health concern in Canada. A key contributing factor to this trend is poor dietary habits, which significantly increase the risk of chronic illnesses.This project aims to analyze dietary patterns and their correlation with lifestyle diseases, leveraging data-driven insights to enhance prevention strategies. By utilizing predictive analytics, we seek to identify high-risk individuals based on their dietary habits and provide personalized recommendations to improve health outcomes.",
+    "url": "https://github.com/MONI5HA/predict"
+  },
+  {
+    "title": "AI-Powered Interview Preparation Chatbot",
+    "summary": "A conversational interview practice tool that asks dynamic questions and accepts spoken responses.",
+    "description": "This project is an AI-driven interview preparation chatbot designed to simulate real interview scenarios, helping users practice answering questions interactively. The chatbot not only presents dynamic interview questions but also integrates speech-to-text functionality, enabling voice-based responses. Users can engage in a conversational manner, improving their communication skills, confidence, and answer formulation in a realistic interview-like environment.",
+    "url": "https://github.com/MONI5HA/Interview_Helpers"
+  },
+  {
+    "title": "LINE OF CREDIT (Data Science Project)",
+    "summary": "A data science project that uses AI and real-time analysis to streamline credit approval.",
+    "description": "The LOC Auto-Approval System automates credit approval using AI and real-time data analysis, reducing manual work and speeding up decisions.   Streamline and automate the approval process.   Minimize manual verification and human errors.   Improve decision-making with AI-driven risk assessment. ",
+    "url": "https://github.com/MONI5HA/Line-of-Credit-Auto-Approval-System"
+  },
+  {
+    "title": "BAMON",
+    "summary": "A business analysis automation project that reduces manual work across requirements gathering, documentation, and analysis.",
+    "description": "BA Automation refers to using tools, scripts, and AI-driven systems to automate the repetitive and time-consuming tasks that Business Analysts typically perform. Instead of manually gathering, documenting, and analyzing requirements, automation helps speed up the process, improve accuracy, and reduce human error.",
+    "url": "https://github.com/MONI5HA/BAMON"
+  }
+]
